@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MUHAMMAD FADLAN SABANI — Portofolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav__wrap">
+      <a class="brand" href="#home">MUHAMMAD FADLAN SABANI<span>&bull;</span></a>
+      <nav class="nav__links">
+        <a href="#about">Tentang</a>
+        <a href="#projects">Project</a>
+        <a href="#contact" class="btn btn--sm">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <img src="face cool.jpeg" keyno style="width: 25%;height: 15%;border-radius: 20%;">
+
+        <p class="eyebrow">Junior Programmer</p>
+        <h1>Halo, saya <span class="accent">Muhammad Fadlan Sabani</span>🦹🏻‍♀️</h1>
+        <p class="lead">Hai! Aku junior programmer yang suka mencoba membuat website walaupun saya masih di tahap dasar tetapi saya
+          akan berusaha untuk mengembangkan skill saya lewat kemampuan yang saya punya dan saya senang
+          mengetahui hal baru di teknologi. 🚀</p>
+        <div class="actions">
+          <a class="btn" href="#projects">Lihat Project</a>
+          <a class="btn btn--ghost" href="#contact">Hubungi Saya</a>
+        </div>
+      </div>
+      <nav class="navbar">
+  <h1 class="brand">LOGO ➡️</h1>
+
+  <img src="lgo.jpeg" alt="Logo" class="logo">
+</nav>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section section--alt">
+    <div class="container grid-2">
+      <div>
+        <h2>Tentang Saya</h2>
+        <p>Halo! Saya seorang Junior Programmer dengan minat besar di dunia pengembangan digital.
+Saya berpengalaman dalam membuat website yang masih mendasar, serta mengembangkan keahlian saya dalam membuat website.
+Selain itu, saya juga memahami tentang Microsoft Excel, mulai dari dasar hingga tingkat lanjut, termasuk penggunaan rumus kompleks, dan pivot table.
+Saya selalu berusaha untuk terus belajar, berinovasi, dan menciptakan solusi digital yang bermanfaat bagi banyak orang. 🚀</p>
+        <p>⚙️ Skill Saya<br>
+
+
+<li>HTML, CSS
+</li>
+<li>Dasar-dasar backend dengan PHP/MySQL
+</li>
+<li>Kreatif dan adaptif terhadap teknologi baru</li>
+
+<li>Kemampuan komunikasi yang baik</li>
+
+<li>kemampuan untuk memahami dan memainkan game</li></p>
+      </div>
+      <div class="card">
+        <h3>Info Singkat</h3>
+        <ul class="list">
+          <li><strong>Lokasi:</strong> Depok, Indonesia</li>
+          <li><strong>Fokus:</strong> UI/UX, Frontend</li>
+          <li><strong>Email:</strong> <a href="mailto:muhammadfadlan@gmail.com">muhammadfadlan@gmail.com</a></li>
+          <li><strong>GitHub:</strong> <a href="#fadlanotw">fadlanotw</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Project Pilihan</h2>
+        <p class="muted">Tiga Project Utama</p>
+      </div>
+
+      <div class="cards three">
+        <article class="project">
+          <img class="project__img" src="animasi keroppi.png" alt="Design System" />
+          <div class="project__body">
+            <h3>Design CSS</h3>
+            <p>Membuat animasi keroppi manual dengan Html & CSS.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span></div>
+          </div>
+        </article>
+
+        <article class="project">
+          <img class="project__img" src="projek lego.jpeg" alt="Analytics" />
+          <div class="project__body">
+            <h3>Projek Lego</h3>
+            <p>Membuat lego dengan sempurna.</p>
+            <div class="tags"><span>Manual</span><span>Manual</span></div>
+          </div>
+        </article>
+
+        <article class="project">
+          <img class="project__img" src="jadwal mapel citra negara.png" alt="App-Jadwal" />
+          <div class="project__body">
+            <h3>App-Jadwal Mata Pelajaran</h3>
+            <p>Halaman admin untuk mengatur jadwal mata pelajaran siswa dengan mudah</p>
+            <div class="tags"><span>HTML</span><span>CSS</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section--alt">
+    <div class="container center">
+      <h2>Kontak</h2>
+      <p class="muted">Ingin kolaborasi? Silahkan kirim email,saya akan segera membalasmu ☺.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:muhammadfadlan@gmail.com">
+          Email Saya
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container foot__wrap">
+      <small>© <span id="year"></span> Muhammad Fadlan Sabani. Portofolio.</small>
+      <a class="link" href="#home">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
